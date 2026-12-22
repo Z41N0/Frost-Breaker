@@ -2,15 +2,15 @@
 
 <p align="center">A pixel-art brick breaker through a frozen valley.<br>Ten levels. Five lives. Guarded lava bricks that add ten seconds of fire.</p>
 
-<p align="center"><a href="https://gr33nops.github.io/Frost-Breaker/">Play in browser</a> · <a href="https://github.com/Gr33nOps/Frost-Breaker/releases/latest">Download the game</a> · <a href="docs/itch-upload.md">Upload to itch.io</a> · <a href="THIRD_PARTY.md">Credits</a></p>
+<p align="center"><a href="https://z41n0.github.io/Frost-Breaker/">Play in browser</a> · <a href="https://github.com/Z41N0/Frost-Breaker/releases/latest">Download the game</a> · <a href="docs/itch-upload.md">Upload to itch.io</a> · <a href="THIRD_PARTY.md">Credits</a></p>
 
 ![Frost Breaker gameplay](docs/media/gameplay.png)
 
 ## Play
 
-**Play online:** [gr33nops.github.io/Frost-Breaker](https://gr33nops.github.io/Frost-Breaker/) (no install required).
+**Play online:** [z41n0.github.io/Frost-Breaker](https://z41n0.github.io/Frost-Breaker/) (no install required).
 
-**Windows:** Download the **Windows ZIP** from [Releases](https://github.com/Gr33nOps/Frost-Breaker/releases/latest), extract it, then run **Play.cmd**. Keep the extracted folders together. No editor or compiler is required.
+**Windows:** Download the **Windows ZIP** from [Releases](https://github.com/Z41N0/Frost-Breaker/releases/latest), extract it, then run **Play.cmd**. Keep the extracted folders together. No editor or compiler is required.
 
 The **web ZIP** is also ready for an itch.io HTML game upload.
 

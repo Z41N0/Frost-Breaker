@@ -88,7 +88,7 @@ def windows(folder):
         'Break frost. Rock stays. Each lava brick adds 10 seconds of piercing time.\n'
         'Levels have 1-3 lava bricks. Lava pauses with play and clears on a lost life or new level.\n'
         'Clear ten levels with five shared lives.\n\n'
-        'Source, credits and updates: https://github.com/Gr33nOps/Frost-Breaker\n', encoding='utf-8')
+        'Source, credits and updates: https://github.com/Z41N0/Frost-Breaker\n', encoding='utf-8')
     return archive(folder, 'windows')
 
 
