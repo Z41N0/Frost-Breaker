@@ -1,6 +1,6 @@
 # Credits and licenses
 
-Frost Breaker code, original artwork and original audio are by Zain Mahmood (Gr33nOps), under the MIT license in `LICENSE`.
+Frost Breaker code, original artwork and original audio are by Z41N0, under the MIT license in `LICENSE`.
 
 - **SFML 2.6.1**, by Laurent Gomila and contributors: zlib/png license. See `third_party/SFML-2.6.1/license.md` in the source repository, or `licenses/SFML.md` in the Windows download. SFML dependencies retain their notices in that license.
 - The bundled **OpenAL Soft 1.18.1** runtime uses LGPL 2. Its license and corresponding source archive are included in `third_party/licenses/` and in the Windows download's `licenses/` directory. Its shared `bin/openal32.dll` can be replaced by a compatible build. FreeType, Ogg, Vorbis and FLAC notices are included there as well.

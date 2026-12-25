@@ -17,4 +17,4 @@ Play in your desktop browser, or download the Windows version and run `Play.cmd`
 
 **Suggested metadata:** Status: Released. Genre: Action. Tags: Arcade, Breakout, Pixel Art, Singleplayer, 2D, Chiptune. Input: Mouse, Keyboard. Average session: 10–30 minutes. Leave accessibility features and mobile support unchecked unless verified for the published page.
 
-Made by **Gr33nOps / Zain Mahmood**. Source and downloads: https://github.com/Z41N0/Frost-Breaker
+Made by **Z41N0**. Source and downloads: https://github.com/Z41N0/Frost-Breaker

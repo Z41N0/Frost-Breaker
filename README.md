@@ -78,4 +78,4 @@ Open `http://localhost:8000`. Serve the files over HTTP; opening `index.html` di
 
 ## License
 
-By **Zain Mahmood / Gr33nOps**. Source code and original assets use the [MIT license](LICENSE). Fonts, SFML and Microsoft runtime files retain their own licenses; see [credits](THIRD_PARTY.md).
+By **Z41N0**. Source code and original assets use the [MIT license](LICENSE). Fonts, SFML and Microsoft runtime files retain their own licenses; see [credits](THIRD_PARTY.md).

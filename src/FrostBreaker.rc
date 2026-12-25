@@ -9,11 +9,11 @@ BEGIN
     BEGIN
         BLOCK "040904b0"
         BEGIN
-            VALUE "CompanyName", "Gr33nOps"
+            VALUE "CompanyName", "Z41N0"
             VALUE "FileDescription", "Frost Breaker"
             VALUE "FileVersion", "2.1.0"
             VALUE "InternalName", "FrostBreaker"
-            VALUE "LegalCopyright", "Copyright 2026 Zain Mahmood"
+            VALUE "LegalCopyright", "Copyright 2026 Z41N0"
             VALUE "OriginalFilename", "Frost Breaker.exe"
             VALUE "ProductName", "Frost Breaker"
             VALUE "ProductVersion", "2.1.0"
