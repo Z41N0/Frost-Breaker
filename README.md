@@ -1,44 +1,46 @@
-<p align="center"><img src="docs/media/logo.png" width="580" alt="Frost Breaker"></p>
+<h1 align="center">
+  <img src="docs/media/title.png" width="800" alt="Frost Breaker">
+</h1>
 
-<p align="center">A pixel-art brick breaker through a frozen valley.<br>Ten levels. Five lives. Guarded lava bricks that add ten seconds of fire.</p>
+<p align="center">
+  A snowy brick breaker where hitting lava lets your ball burn straight through the ice.<br>
+  Made with C++ and SFML for Windows, and JavaScript for the browser.
+</p>
 
-<p align="center"><a href="https://z41n0.github.io/Frost-Breaker/">Play in browser</a> · <a href="https://github.com/Z41N0/Frost-Breaker/releases/latest">Download the game</a> · <a href="docs/itch-upload.md">Upload to itch.io</a> · <a href="THIRD_PARTY.md">Credits</a></p>
+<p align="center">
+  <a href="https://z41n0.itch.io/frost-breaker"><b>Play on itch.io</b></a>
+</p>
 
-![Frost Breaker gameplay](docs/media/gameplay.png)
+<p align="center">
+  <img src="docs/media/gameplay.gif" width="640" alt="Frost Breaker gameplay">
+</p>
 
-## Play
+## How to play
 
-**Play online:** [z41n0.github.io/Frost-Breaker](https://z41n0.github.io/Frost-Breaker/) (no install required).
+Use the paddle to keep the ball up and break the ice bricks. Rock bricks can't be broken. Each level
+has one to three lava bricks. Hitting one sets the ball on fire for 10 seconds, and a burning ball
+goes straight through ice. Hitting another lava brick adds 10 seconds.
 
-**Windows:** Download the **Windows ZIP** from [Releases](https://github.com/Z41N0/Frost-Breaker/releases/latest), extract it, then run **Play.cmd**. Keep the extracted folders together. No editor or compiler is required.
+There are ten levels and you get five lives for the whole game. Losing a life or starting a new
+level puts the fire out.
 
-The **web ZIP** is also ready for an itch.io HTML game upload.
+| | Mouse | Keyboard |
+|---|---|---|
+| Move | Move the mouse | `Left` / `Right` |
+| Launch the ball | Click | `Space` |
+| Pause | | `Esc` |
+| Mute (browser) | Music button | `M` |
 
-| Action | Control |
-| --- | --- |
-| Move | Mouse or Left / Right |
-| Launch | Left click or Space |
-| Pause / resume | Escape |
-| Restart after a win or game over | Play Again or Space |
-| Mute audio in browser | Music button or M |
+Your high score is saved on your own computer. The browser and Windows versions keep separate scores.
 
-Break every frost brick to advance. Rock blocks are permanent obstacles. Each level has one to three guarded lava bricks, arranged to suit its formation. Every pickup adds **10 seconds** to your remaining lava time. While active, the ball passes through frost; walls, rocks and the paddle still bounce it. The sidebar shows the countdown, which freezes when paused. Lava also clears when you lose a life or enter the next level. Your five lives last for the whole campaign, and your best score is saved locally.
+<p align="center">
+  <img src="docs/media/menu.png" width="390" alt="Title screen">
+  <img src="docs/media/levels/level-03.png" width="390" alt="Level 3, Twin Peaks">
+</p>
 
-## A journey through the valley
+## Building from source
 
-Frozen Gate → The Frostwood → Twin Peaks → Glacier Cave → Sky Bridge → Old Watchtower → Ancient Temple → Icebound Castle → Frost Guardian → Frost Crown.
-
-<p><img src="docs/media/menu.png" width="49%" alt="Frost Breaker menu"> <img src="docs/media/levels/level-03.png" width="49%" alt="Twin Peaks gameplay with the normal stone ball"></p>
-
-[![All ten level formations, from Frozen Gate to Frost Crown](docs/media/campaign-preview.png)](docs/media/campaign-preview.png)
-
-Small previews of all ten levels. [Full-size screenshots](docs/media/levels) show each level with the normal stone ball.
-
-The game includes editable pixel artwork, animated glints and fragments, original chiptune music, and arcade sound effects. The browser and Windows versions share the same artwork and level layouts.
-
-## Build and test
-
-**Windows:** Install Visual Studio with **Desktop development with C++**, then run:
+**Windows.** Install Visual Studio with *Desktop development with C++*, then run:
 
 ```bat
 build.cmd
@@ -46,9 +48,9 @@ tests\run-tests.cmd
 Play.cmd
 ```
 
-The included SFML 2.6.1 libraries target **Win32 / x86**. Open `Frost Breaker.sln` for the IDE, or use `build.cmd Debug` for a debug build.
+SFML 2.6.1 (32-bit) is included.
 
-**Browser:** Install Python 3 and Node.js 20 or newer. No npm packages are needed.
+**Browser.** You need Python 3 and Node.js 20 or newer.
 
 ```sh
 npm test
@@ -56,26 +58,20 @@ python scripts/package_release.py --web-only
 python -m http.server 8000 --directory dist/web
 ```
 
-Open `http://localhost:8000`. Serve the files over HTTP; opening `index.html` directly does not load JavaScript modules. The game makes no network requests beyond its own local resources.
-
-**Packages:** After a Windows Release build, run `python scripts/package_release.py`, then `python tests/verify_release.py`. The resulting ZIPs and SHA-256 checksums are in `dist/`. [Release and itch.io instructions](docs/itch-upload.md) describe each download.
+Then open <http://localhost:8000>.
 
 ## Project layout
 
-| Folder | Contents |
-| --- | --- |
-| `src/` | C++ game, swept collision geometry, campaign layouts |
-| `web/` | Browser game: canvas rendering, input and Web Audio |
-| `assets/images/`, `assets/animations/`, `assets/sounds/` | Game-ready artwork and audio |
-| `assets/aseprite/`, `assets/manual-redraw/`, `assets/branding/` | Editable pixel-art sources |
-| `assets/audio-source/` | BeepBox songs and jsfxr effect patches |
-| `scripts/` | Builds, packaging, artwork exports and campaign playtests |
-| `tests/` | Physics, game-state, artwork, audio and package checks |
-| `docs/` | Screenshots, cover art and itch.io page copy |
-| `third_party/` | SFML headers, libraries and licenses |
+| Folder | What's in it |
+|---|---|
+| `src/` | The Windows game. `src/Levels.cpp` holds all ten levels for both versions |
+| `web/` | The browser version |
+| `assets/` | Art and sound, with the Aseprite, Piskel and BeepBox source files |
+| `scripts/` | Scripts for building, packaging and exporting art |
+| `tests/` | Tests for the game, art, sound and packages |
+| `third_party/` | SFML and its licences |
 
-`bin/`, `build/`, `dist/`, personal scores and local backups are excluded from Git. `src/Levels.cpp` is the source of all ten formations; packaging exports those layouts to the browser automatically.
+## Licence
 
-## License
-
-By **Z41N0**. Source code and original assets use the [MIT license](LICENSE). Fonts, SFML and Microsoft runtime files retain their own licenses; see [credits](THIRD_PARTY.md).
+The code, art and sound are under the [MIT licence](LICENSE). Fonts, SFML and the Microsoft runtime
+files keep their own licences, listed in [THIRD_PARTY.md](THIRD_PARTY.md).
